@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TestSuite]" verbose="3">
+  <test thread-count="5" name="Testcase(failed)" verbose="3">
+    <classes>
+      <class name="TestNG.Parameterization">
+        <methods>
+          <include name="getName"/>
+        </methods>
+      </class> <!-- TestNG.Parameterization -->
+    </classes>
+  </test> <!-- Testcase(failed) -->
+</suite> <!-- Failed suite [TestSuite] -->

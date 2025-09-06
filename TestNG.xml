@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="TestSuite" verbose="2">
+    <test name="Testcase">
+    <parameter name="Name" value="Girinath"/>
+        <classes>
+            <class name="DataDriven.CorrectCorrect"/>
+            <class name="DataDriven.CorrectWrong"/>
+            <class name="DataDriven.WrongCorrect"/>
+            <class name="DataDriven.WrongWrong"/>
+            <!-- Packagename.classname -->
+        </classes>
+    </test>
+</suite>
